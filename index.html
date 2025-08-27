@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portrait Drawing Quiz - Who Wants to Be a Millionaire Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="logo">
+                <h1>Portrait Drawing Quiz</h1>
+                <p>Ballarat High School</p>
+            </div>
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <p>Test your knowledge of observation drawing and portrait proportions!</p>
+                <p>Answer 12 questions about drawing human faces and proportions.</p>
+                <p>Click on your chosen answer and see if you're correct!</p>
+            </div>
+            <button id="start-btn" class="start-button">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress">
+                    <span id="question-counter">Question 1 of 12</span>
+                </div>
+                <div class="score">
+                    <span id="score-display">Score: 0/12</span>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="question-text">Question will appear here</h2>
+            </div>
+            
+            <div class="answers-container">
+                <button class="answer-btn" data-answer="A">
+                    <span class="answer-letter">A</span>
+                    <span class="answer-text">Answer A</span>
+                </button>
+                <button class="answer-btn" data-answer="B">
+                    <span class="answer-letter">B</span>
+                    <span class="answer-text">Answer B</span>
+                </button>
+                <button class="answer-btn" data-answer="C">
+                    <span class="answer-letter">C</span>
+                    <span class="answer-text">Answer C</span>
+                </button>
+                <button class="answer-btn" data-answer="D">
+                    <span class="answer-letter">D</span>
+                    <span class="answer-text">Answer D</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- End Screen -->
+        <div id="end-screen" class="screen">
+            <div class="results">
+                <h1>Quiz Complete!</h1>
+                <div class="final-score">
+                    <h2 id="final-score-text">You answered X out of 12 questions correctly!</h2>
+                    <div id="percentage-score"></div>
+                </div>
+                <div class="performance-message">
+                    <p id="performance-text"></p>
+                </div>
+                <button id="restart-btn" class="start-button">Take Quiz Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="background-music" loop>
+        <source src="quiz_background_music.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="correct-sound">
+        <source src="correct_answer.wav" type="audio/wav">
+    </audio>
+    <audio id="wrong-sound">
+        <source src="wrong_answer.wav" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
